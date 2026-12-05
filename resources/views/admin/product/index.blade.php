@@ -65,7 +65,7 @@
                                     <td>{{$product->english_title}}</td>
 									<td>{{$product->brand->title}}</td>
 									<td>{{$product->category->title}}</td>
-                                    <td>{{$product->tracking_code}}</td>
+                                    <td dir="ltr">{{$product->tracking_code}}</td>
 									<td>
 										<span id="{{$product->id}}">{{FetchStatus($product->status)}}</span>
 									</td>

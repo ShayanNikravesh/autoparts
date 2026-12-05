@@ -50,6 +50,18 @@ class ProductController extends Controller
     public function filter(Request $request)
     {
 
+        // dd($request);
+        $request->validate([
+            'category'   => ['sometimes', 'array'],
+            'category.*' => ['integer'],
+
+            'brand'      => ['sometimes', 'array'],
+            'brand.*'    => ['integer'],
+
+            'min_price'  => ['nullable', 'integer', 'min:0'],
+            'max_price'  => ['nullable', 'integer', 'min:0'],
+        ]);
+
         $query = Product::query();
 
         $query->where('status', '!=', 'inactive');

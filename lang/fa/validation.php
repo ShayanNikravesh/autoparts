@@ -220,6 +220,7 @@ return [
         'stock' => 'تعداد',
         'price_discounted' => 'قیمت با تخفیف',
         'message' => 'متن پیام',
+        'tracking_code' => 'کد فنی',
     ],
 
 

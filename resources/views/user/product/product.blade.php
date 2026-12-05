@@ -68,7 +68,7 @@
                                         </li>
                                         <li class="fs-6">
                                             <span class="gray-600">کد محصول :</span>
-                                            <span>{{$product->tracking_code}}</span>
+                                            <span dir="ltr">{{$product->tracking_code}}</span>
                                         </li>
                                         <li class="fs-6">
                                             <span class="gray-600">مشخصات :</span>

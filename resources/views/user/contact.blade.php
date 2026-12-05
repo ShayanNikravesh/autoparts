@@ -49,23 +49,23 @@
         <!--Contact Us Information:start-->
         <div class="contact-us-wrapper mb-3">
             <div class="contact-us-header pb-2">
-                <h2 class="fs-5 fw-bold">اطلاعات برگ شاپ</h2>
+                <h2 class="fs-5 fw-bold">اطلاعات فروشگاه :</h2>
                 <div class="vertical-line"></div>
             </div>
             <div class="contact-us-content mt-3">
-                <!--                address-->
+                <!--address-->
                 <div class="mb-3">
-                    <strong class="fs-5">آدرس دفتر مرکزی</strong>
-                    <p class="fs-7 mt-2">سبزوار - بلوار آزادگان - آزادگان 19 - کوچه شهید امری - پلاک 92</p>
+                    <strong class="fs-5">آدرس دفتر مرکزی :</strong>
+                    <p class="fs-7 mt-2">تهران ـ خیابان امیر کبیر ـ بعد از خیابان ملت ـ پاساژ کاشانی</p>
                 </div>
-                <!--                contact phone email ...-->
+                <!--contact phone email ...-->
                 <div class="mb-3">
-                    <strong class="fs-5">شماره تماس</strong>
-                    <p class="fs-7 mt-2">0930587474</p>
+                    <strong class="fs-5">شماره تماس :</strong>
+                    <p class="fs-7 mt-2">09125786982</p>
                 </div>
                 <div class="mb-3">
-                    <strong class="fs-5">ایمیل</strong>
-                    <p class="fs-7 mt-2">info@bergShop.com</p>
+                    <strong class="fs-5">ایمیل :</strong>
+                    <p class="fs-7 mt-2">Amirbm1079@gmail.com</p>
                 </div>
             </div>
         </div>

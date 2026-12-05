@@ -44,7 +44,7 @@
                         <div class="col-6 col-md-4">
                             <div class="mb-8 d-flex flex-column">
                                 <span class="text-dark font-weight-bold mb-4">کد محصول :</span>
-                                <span class="text-muted font-weight-bolder font-size-lg">{{$product->tracking_code}}</span>
+                                <span class="text-muted font-weight-bolder font-size-lg" dir="ltr">{{$product->tracking_code}}</span>
                             </div>
                         </div>
                         <div class="col-6 col-md-4">

@@ -1223,8 +1223,8 @@ p {
   text-align: center;
 }
 .suggestions .wrapper .row .suggest-item a img {
-  height: 80px !important;
-  width: 80px;
+  height: 150px !important;
+  width: 150px;
   object-fit: contain;
 }
 .suggestions .wrapper .row .suggest-item a h4 {

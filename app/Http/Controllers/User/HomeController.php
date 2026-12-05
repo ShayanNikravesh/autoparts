@@ -25,7 +25,7 @@ class HomeController extends Controller
         $products = Product::where('status','active')->latest()->get();
 
         //Recent Products
-        $recent_products = $products->take(18);
+        $recent_products = $products->take(25);
 
         return view('user.index',compact('carousel','medium_banner','small_banner','articles','products','recent_products'));
     }

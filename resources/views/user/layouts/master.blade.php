@@ -33,213 +33,6 @@
 <!--Body::start-->
 <body>
 @routes
-<!--Loader:start-->
-{{-- <div class="loader mt-5">
-    <div class="custom-navbar">
-        <!--Navbar Mobile In Loader:start-->
-        <div class="top-navbar">
-            <!--Top Mobile Navbar In Mobile :start-->
-            <div class="top-mobile-navbar py-1 border-bottom-gray-150">
-                <!--Container:start-->
-                <div class="container d-flex justify-content-between align-items-center">
-                    <!--Top Mobile Navbar Right:start-->
-                    <div class="top-mobile-navbar-right d-flex justify-content-between align-items-center">
-                        <!--Humber Btn:start-->
-                        <!--begin::Svg Icon-->
-                        <svg class="blur-up" xmlns="http://www.w3.org/2000/svg"
-                             xmlns:xlink="http://www.w3.org/1999/xlink"
-                             width="24px"
-                             height="24px" viewBox="0 0 24 24" version="1.1">
-                            <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                <rect x="0" y="0" width="24" height="24"/>
-                                <rect fill="#000000" x="4" y="4" width="7" height="7" rx="1.5"/>
-                                <path d="M5.5,13 L9.5,13 C10.3284271,13 11,13.6715729 11,14.5 L11,18.5 C11,19.3284271 10.3284271,20 9.5,20 L5.5,20 C4.67157288,20 4,19.3284271 4,18.5 L4,14.5 C4,13.6715729 4.67157288,13 5.5,13 Z M14.5,4 L18.5,4 C19.3284271,4 20,4.67157288 20,5.5 L20,9.5 C20,10.3284271 19.3284271,11 18.5,11 L14.5,11 C13.6715729,11 13,10.3284271 13,9.5 L13,5.5 C13,4.67157288 13.6715729,4 14.5,4 Z M14.5,13 L18.5,13 C19.3284271,13 20,13.6715729 20,14.5 L20,18.5 C20,19.3284271 19.3284271,20 18.5,20 L14.5,20 C13.6715729,20 13,19.3284271 13,18.5 L13,14.5 C13,13.6715729 13.6715729,13 14.5,13 Z"
-                                      fill="#000000" opacity="0.3"/>
-                            </g>
-                        </svg>
-                        <!--end::Svg Icon-->
-
-                        <!--Humber Btn:end-->
-                    </div>
-                    <!--Top Mobile Navbar Right:end-->
-
-                    <!--Top Mobile Navbar Middle:start-->
-                    <div class="top-mobile-navbar-middle d-flex justify-content-between align-items-center">
-                        <!--Logo:start-->
-                        <a href="javascript:void(0)" class="navbar-brand">
-                            <img src="{{asset('user_assets/img/logos/Logo.PNG')}}" alt="لوگو" class="blur-up">
-                        </a>
-                        <!--Logo:end-->
-                    </div>
-                    <!--Top Mobile Navbar Middle:end-->
-
-                    <!--Top Mobile Navbar Left:start-->
-                    <div class="top-mobile-navbar-left">
-                        <!--begin::Svg Icon-->
-                        <svg class="blur-up" xmlns="http://www.w3.org/2000/svg"
-                             xmlns:xlink="http://www.w3.org/1999/xlink"
-                             width="24px"
-                             height="24px" viewBox="0 0 24 24" version="1.1">
-                            <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                <rect x="0" y="0" width="24" height="24"/>
-                                <circle fill="#000000" opacity="0.3" cx="12" cy="12" r="10"/>
-                                <path d="M12,16 C12.5522847,16 13,16.4477153 13,17 C13,17.5522847 12.5522847,18 12,18 C11.4477153,18 11,17.5522847 11,17 C11,16.4477153 11.4477153,16 12,16 Z M10.591,14.868 L10.591,13.209 L11.851,13.209 C13.447,13.209 14.602,11.991 14.602,10.395 C14.602,8.799 13.447,7.581 11.851,7.581 C10.234,7.581 9.121,8.799 9.121,10.395 L7.336,10.395 C7.336,7.875 9.31,5.922 11.851,5.922 C14.392,5.922 16.387,7.875 16.387,10.395 C16.387,12.915 14.392,14.868 11.851,14.868 L10.591,14.868 Z"
-                                      fill="#000000"/>
-                            </g>
-                        </svg><!--end::Svg Icon-->
-                    </div>
-                    <!--Top Mobile Navbar Left:end-->
-                </div>
-                <!--Container:end-->
-            </div>
-            <!--Top Mobile Navbar In Mobile:end-->
-        </div>
-        <div class="main-navbar pt-1">
-            <!--Main Mobile Navbar:start-->
-            <div class="main-mobile-navbar py-2">
-                <!--Container:start-->
-                <div class="container d-flex justify-content-between align-items-center">
-                    <!--Main Mobile Navbar Right:start-->
-                    <div class="main-mobile-navbar-right">
-                        <!--Search Form:start-->
-                        <form action="javascript:void(0)" class="position-relative">
-                            <input class="form-control border-0 fs-6 fw-normal bg-gray-150 border-radius-xl py-2" type="search" placeholder="جستجو">
-                            <button class="btn position-absolute" type="submit">
-                                <i class="fab fa-sistrix gray-500 fw-md fs-5 blur-up"></i>
-                            </button>
-                        </form>
-                        <!--Search Form:end-->
-                    </div>
-                    <!--Main Mobile Navbar Right:end-->
-
-                    <!--Main Mobile Navbar Left:start-->
-                    <div class="main-mobile-navbar-left">
-                        <!--Login and Register:start-->
-                        
-                        <!--Login and Register:end-->
-
-                        <!--Shopping Cart Button:start-->
-                        
-                        <!--Shopping Cart Button:end-->
-                    </div>
-                    <!--Main Mobile Navbar Left:end-->
-                </div>
-                <!--Container:end-->
-            </div>
-            <!--Main Mobile Navbar:end-->
-        </div>
-        <!--Navbar Mobile In Loader:end-->
-
-        <!--Top Navbar In Loader::start-->
-        <div class="top-navbar navbar-expand-lg navbar-light py-2">
-            <!--Container:start-->
-            <div class="container d-flex justify-content-between align-items-center">
-                <!--Top Navbar Right:start-->
-                <div class="top-nav-right d-flex justify-content-between align-items-center">
-                    <!--Logo:start-->
-                    <a href="javascript:void(0)" class="navbar-brand">
-                        <img src="{{asset('user_assets/img/logos/Logo.PNG')}}" alt="لوگو" class="blur-up">
-                    </a>
-                    <!--Logo:end-->
-
-                    <!--Search Form:start-->
-                    <form action="{{ route('search') }}" class="position-relative" method="GET">
-                        <input class="form-control border-0 fs-6 fw-normal border-radius-xl bg-gray-150" type="search" placeholder="جستجو">
-                        <button class="btn position-absolute" type="submit">
-                            <i class="fab fa-sistrix fw-md fs-5 gray-500 blur-up"></i>
-                        </button>
-                    </form>
-                    <!--Search Form:end-->
-                </div>
-                <!--Top Navbar Right:end-->
-
-                <!--Top Navbar Left:start-->
-                
-                <!--Top Navbar Left:end-->
-            </div>
-            <!--Container:end-->
-        </div>
-        <!--Top Navbar In Loader::end-->
-
-        <!--Navbar In Loader::start-->
-        <nav class="main-navbar navbar navbar-expand-lg navbar-light bg-light custom-box-shadow-s-1-bottom py-1">
-            <!--    Container:start-->
-            <div class="container d-flex justify-content-between align-items-center">
-                <!--Navbar Right:start-->
-                <div class="navbar-right">
-                    <!--Navbar Wrapper:start-->
-                    <ul class="navbar-nav mb-2 mb-lg-0 d-flex justify-content-between align-items-center position-relative">
-                        <!--Navbar Item:start-->
-                        <li class="nav-item d-flex justify-content-between align-items-center position-relative">
-                            <!--begin::Svg Icon-->
-                            <svg class="blur-up" xmlns="http://www.w3.org/2000/svg"
-                                 xmlns:xlink="http://www.w3.org/1999/xlink"
-                                 width="24px"
-                                 height="24px" viewBox="0 0 24 24" version="1.1">
-                                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <rect x="0" y="0" width="24" height="24"/>
-                                    <rect fill="#000000" x="4" y="4" width="7" height="7" rx="1.5"/>
-                                    <path d="M5.5,13 L9.5,13 C10.3284271,13 11,13.6715729 11,14.5 L11,18.5 C11,19.3284271 10.3284271,20 9.5,20 L5.5,20 C4.67157288,20 4,19.3284271 4,18.5 L4,14.5 C4,13.6715729 4.67157288,13 5.5,13 Z M14.5,4 L18.5,4 C19.3284271,4 20,4.67157288 20,5.5 L20,9.5 C20,10.3284271 19.3284271,11 18.5,11 L14.5,11 C13.6715729,11 13,10.3284271 13,9.5 L13,5.5 C13,4.67157288 13.6715729,4 14.5,4 Z M14.5,13 L18.5,13 C19.3284271,13 20,13.6715729 20,14.5 L20,18.5 C20,19.3284271 19.3284271,20 18.5,20 L14.5,20 C13.6715729,20 13,19.3284271 13,18.5 L13,14.5 C13,13.6715729 13.6715729,13 14.5,13 Z"
-                                          fill="#000000" opacity="0.3"/>
-                                </g>
-                            </svg><!--end::Svg Icon-->
-                            <a class="mx-2 py-2" href="javascript:void(0)">دسته بندی کالاها</a>
-                            <!--            Navbar Item:start-->
-                            <span class="horizontal-line mx-1 me-2"></span>
-                            <!--Navbar Item:end-->
-                        </li>
-                        <!--Navbar Item:end-->
-                    </ul>
-                    <!--Navbar Wrapper:end-->
-                </div>
-                <!--Navbar Right:end-->
-
-                <!--Navbar Left:start-->
-                <div class="navbar-left">
-                    <!--Navbar Item:start-->
-                    <!--Navbar Item:end-->
-                </div>
-                <!--Navbar Left:end-->
-            </div>
-            <!--    Container:end-->
-        </nav>
-        <!--Navbar In Loader::end-->
-    </div>
-
-    <!--    Header In Loader:start-->
-    <header class="header"></header>
-    <!--    Header In Loader:end-->
-
-    <!--    Banners In Loader:start don't change if you only the back-end programmer-->
-    <div class="banners-loader mt-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 mb-4">
-                    <div class="contain-banners p-5">
-                        <div>
-                            <h4></h4>
-                            <h3></h3>
-                            <h6></h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 mb-4">
-                    <div class="contain-banners p-5">
-                        <div>
-                            <h4></h4>
-                            <h3></h3>
-                            <h6></h6>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!--    Banners In Loader:end don't change if you only the back-end programmer-->
-
-
-</div> --}}
-<!--Loader:end-->
 
 <!--Navbar:start-->
 <div class="custom-navbar" id="customNavbar">
@@ -289,7 +82,7 @@
         <div class="top-mobile-navbar border-bottom-gray-150" id="topMobileNavbar">
             <!--        Container:start-->
             <div class="container d-flex justify-content-between align-items-center">
-                <!--        Top Mobile Navbar Right:start-->
+                <!--Top Mobile Navbar Right:start-->
                 <div class="top-mobile-navbar-right d-flex justify-content-between align-items-center">
                     <!--            Humber Btn:start-->
                     <a href="javascript:void(0)" class="navbar-brand openNavbarBtn">
@@ -305,19 +98,19 @@
                             </g>
                         </svg><!--end::Svg Icon-->
                     </a>
-                    <!--            Humber Btn:end-->
+                    <!--Humber Btn:end-->
 
-                    <!--                Navbar Items:start-->
+                    <!--Navbar Items:start-->
                     <div class="navbar-items-mobile">
-                        <!--                    Navbar Items Mobile Header:start-->
+                        <!--Navbar Items Mobile Header:start-->
                         <div class="navbar-items-mobile-header d-flex justify-content-between align-items-center border-bottom-gray-300 p-3">
-                            <!--                    Navbar Items Mobile Title:start-->
+                            <!--Navbar Items Mobile Title:start-->
                             <div class="navbar-items-mobile-title">
                                 <h5 class="fw-bold">منوی فروشگاه</h5>
                             </div>
-                            <!--                    Navbar Items Mobile Title:end-->
+                            <!--Navbar Items Mobile Title:end-->
 
-                            <!--                    Navbar Items Mobile Close Button:start-->
+                            <!--Navbar Items Mobile Close Button:start-->
                             <div class="navbar-items-mobile-close-btn">
                                 <i class="fa fa-times fs-5"></i>
                             </div>
@@ -402,7 +195,7 @@
                                     <!--Navbar Items Child:end-->
                                 </li>
                                 <li class="border-bottom-gray-150 px-2 py-3">
-                                    <a href="{{ route('blog') }}" class="fs-6 fw-bold d-block showSubMenu">
+                                    <a href="{{ route('blog') }}" class="fs-6 fw-bold d-block">
                                         <!--begin::Svg-->
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-text" viewBox="0 0 16 16">
                                             <path d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5M5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1z"/>
@@ -413,7 +206,7 @@
                                     </a>
                                 </li>
                                 <li class="border-bottom-gray-150 px-2 py-3">
-                                    <a href="{{ route('about') }}" class="fs-6 fw-bold d-block showSubMenu">
+                                    <a href="{{ route('about') }}" class="fs-6 fw-bold d-block">
                                         <!--begin::Svg-->
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-info-circle" viewBox="0 0 16 16">
                                             <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
@@ -424,11 +217,10 @@
                                     </a>
                                 </li>
                                 <li class="border-bottom-gray-150 px-2 py-3">
-                                    <a href="{{ route('contact') }}" class="fs-6 fw-bold d-block showSubMenu">
+                                    <a href="{{ route('contact') }}" class="fs-6 fw-bold d-block">
                                         <!--begin::Svg-->
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-question-circle" viewBox="0 0 16 16">
-                                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
-                                            <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286m1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94"/>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
                                         </svg>
                                         <!--end::Svg Icon-->
                                         تماس با ما
@@ -439,37 +231,28 @@
                         <!--Navbar Items Mobile Body:end-->
 
                     </div>
-                    <!--                Navbar Items:end-->
+                    <!--Navbar Items:end-->
                 </div>
-                <!--        Top Mobile Navbar Right:end-->
+                <!--Top Mobile Navbar Right:end-->
 
                 <!--Top Mobile Navbar Middle:start-->
                 <div class="top-mobile-navbar-middle d-flex justify-content-between align-items-center">
                     <!--Logo:start-->
-                    {{-- <a href="index.html" class="navbar-brand pb-2" title="">
-                        <img src="{{asset('user_assets/img/logo/Logo2.png')}}" alt="لوگو">
-                    </a> --}}
+                    <a href="{{ route('user_index') }}" class="navbar-brand pb-2" title="">
+                        <img class="border-radius-circle" src="{{asset('user_assets/img/logos/Logo.PNG')}}" style="width :35px;height: 35px;" alt="لوگو">
+                    </a>
                     <!--Logo:end-->
                 </div>
                 <!--Top Mobile Navbar Middle:end-->
 
                 <!--Top Mobile Navbar Left:start-->
                 <div class="top-mobile-navbar-left">
-                    {{-- <a href="faq.html" title="">
+                    <a href="{{ route('contact') }}" title="">
                         <!--begin::Svg Icon-->
-                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px"
-                                height="24px" viewBox="0 0 24 24" version="1.1">
-                                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                                    <rect x="0" y="0" width="24" height="24"/>
-                                    <circle fill="#000000" opacity="0.3" cx="12" cy="12" r="10"/>
-                                    <path d="M12,16 C12.5522847,16 13,16.4477153 13,17 C13,17.5522847 12.5522847,18 12,18 C11.4477153,18 11,17.5522847 11,17 C11,16.4477153 11.4477153,16 12,16 Z M10.591,14.868 L10.591,13.209 L11.851,13.209 C13.447,13.209 14.602,11.991 14.602,10.395 C14.602,8.799 13.447,7.581 11.851,7.581 C10.234,7.581 9.121,8.799 9.121,10.395 L7.336,10.395 C7.336,7.875 9.31,5.922 11.851,5.922 C14.392,5.922 16.387,7.875 16.387,10.395 C16.387,12.915 14.392,14.868 11.851,14.868 L10.591,14.868 Z"
-                                        fill="#000000"/>
-                                </g>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
                             </svg>
                         <!--end::Svg Icon-->
-                    </a> --}}
-                    <a href="{{ route('user_index') }}" class="navbar-brand pb-2" title="">
-                        <img class="border-radius-circle" src="{{asset('user_assets/img/logos/Logo.PNG')}}" style="width :45px" alt="لوگو">
                     </a>
                 </div>
                 <!--Top Mobile Navbar Left:end-->
@@ -604,9 +387,8 @@
                     <li class="nav-item d-flex justify-content-between align-items-center position-relative">
                         <a class="mx-2 py-2" href="{{ route('contact') }}" title="">
                             <!--begin::Svg Icon-->
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-question-circle" viewBox="0 0 16 16">
-                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
-                                <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286m1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94"/>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
                             </svg>
                             <!--end::Svg Icon-->
                             تماس با ما
@@ -667,7 +449,9 @@
             <div class="footer-top-detial d-flex justify-content-between align-items-center">
                 <div class="">
                     <a href="{{ route('user_index') }}" title=""><img class="border-radius-circle" src="{{asset('user_assets/img/logos/Logo.PNG')}}" style="width: 30px; height: 30px" alt=""></a>
-                    <p class="mt-2 fs-7">تلفن : 09125786982</p>
+                    <p class="mt-2 fs-7">تلفن :
+                        09397805467 - 09125786982
+                    </p>
                 </div>
                 <a href="#top" class="back-to-top border-radius-xl px-3 py-2 gray-600 fs-7">
                     برگشت به بالا
@@ -770,11 +554,11 @@
 <script src="{{asset('user_assets/js/vendors/xzoom/xzoom.min.js')}}"></script>
  
 <!--Inspect-->
-<script>
+{{-- <script>
     document.addEventListener('contextmenu', function (event) {
         event.preventDefault();
     });
-</script>
+</script> --}}
 
 @sweetAlert
 </body>

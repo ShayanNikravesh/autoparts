@@ -106,7 +106,7 @@
     <!--Story Section:end-->
 
     <!--Main:start-->
-    <main class="container mt-5">
+    <main class="container mt-5 mt-xxxx-large category">
         <header class="header my-5">
             <!-- Slider:start -->
             <div class="swiper headerSlider border-radius-3xl">
@@ -128,18 +128,22 @@
         <section class="suggestions">
             <h2 class="text-center fs-4">جدید ترین ها :</h2>
             <div class="wrapper mt-4 border-radius-3xl border border-gray-300 overflow-hidden">
-                <div class="row">
+                <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5">
                     @foreach ($recent_products as $product)
                         @php
                             $photo = $product->photos->first();
                         @endphp
-                        <div class="suggest-item col-6 col-md-4 col-lg-2 col-xl-2">
+                        <div class="suggest-item">
                             <div class="p-3">
                                 <a target="_blank" href="{{ route('single_product',$product->tracking_code) }}" title="" class="stretched-link">
                                     @isset($photo)
                                         <img src="{{asset($photo->src)}}" alt="" title="" class="img-fluid p-1">
                                     @endisset
                                     <h4 class="mt-3 fs-7">{{ $product->title }}</h4>
+                                    <br>
+                                    <span class="fw-bold text-dark">{{priceFormatter($product->price)}}</span>
+                                    <br>
+                                    <span class="gray-500">{{$product->tracking_code}}</span>
                                 </a>
                             </div>
                         </div>
@@ -167,10 +171,10 @@
         <!--Categories:start-->
         <section class="categories mt-5">
             <h2 class="text-center fs-4">دسته بندی ها :</h2>
-            <div class="row mt-5">
-                <div class="col-sm-12 col-md-12 col-lg-10 col-xl-10 offset-sm-0 offset-md-0 offset-lg-2 offset-xl-2 mb-3">
+            <div class="row mt-5 justify-content-center">
+                <div class="col-sm-12 col-md-12 col-lg-10 col-xl-10 offset-sm-0 offset-md-0  mb-3">
                     <!--Row:start-->
-                    <div class="row">
+                    <div class="row justify-content-center">
                         @foreach ($categories as $category)
                             <!--Category Item:start-->
                             <div class="col-4 col-lg-2 col-xl-2 mb-4">
@@ -203,43 +207,7 @@
         <!--Small Banners:end-->
 
         <!--Best Brands:start-->
-        <section class="best-brands border-radius-3xl border border-gray-300 mt-4 pb-4">
-            <!--Section Title:start-->
-            <h2 class="text-center my-4 section-title fs-4">
-            برندها
-            </h2>
-            <!--Section Title:end-->
-
-            <!--Slider:start-->
-            <div class="swiper brandsSlider">
-                <div class="swiper-wrapper justify-content-center">
-
-                    <!--Brands Item:start-->
-                    <div class="swiper-slide position-relative">
-                        <div class="brands-item d-flex justify-content-center align-items-center">
-                            <a href="javascript:;" title="" class="stretched-link">
-                                <img src="{{asset('user_assets/img/brands/KIA2.png')}}" alt="" title="" class="img-fluid p-3">
-                            </a>
-                        </div>
-                    </div>
-                    <!--Brands Item:end-->
-
-                    <!--Brands Item:start-->
-                    <div class="swiper-slide position-relative">
-                        <div class="brands-item d-flex justify-content-center align-items-center">
-                            <a href="javascript:;" title="" class="stretched-link">
-                                <img src="{{asset('user_assets/img/brands/Hyundai.png')}}" alt="" title="" class="img-fluid p-3">
-                            </a>
-                        </div>
-                    </div>
-                    <!--Brands Item:end-->
-
-                </div>
-                <div class="swiper-button-next bg-light border-radius-circle"></div>
-                <div class="swiper-button-prev bg-light border-radius-circle"></div>
-            </div>
-            <!--Slider:end-->
-        </section>
+        
         <!--Best Brands:end-->
 
         <!--Blog Section:start-->
